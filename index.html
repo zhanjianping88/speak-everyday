@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speak Everyday</title>
+    <link rel="stylesheet" href="./styles.css?v=20260713-150verbs-examples-fix1" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Speak Everyday</p>
+          <h1>每天 20 分钟，练会出国生活真正用得上的英语表达</h1>
+          <p class="hero-text">
+            整个课程浓缩成 150 个核心动词，并围绕它们展开 500 个高频 Chunks。目标不是背更多单词，而是真正学会最常用的表达骨架。
+          </p>
+          <div class="hero-stats" id="hero-stats"></div>
+        </div>
+        <div class="hero-card">
+          <p class="hero-card-label">核心学习模型</p>
+          <div class="hero-card-metric">Verb -> Chunk</div>
+          <p class="hero-card-note">先用 150 个最重要的动词，撬动 500 个最常用的生活表达。</p>
+        </div>
+      </header>
+
+      <main class="layout">
+        <aside class="sidebar">
+          <section class="panel">
+            <div class="panel-header">
+              <h2>课程目录</h2>
+              <p>150 个核心动词</p>
+            </div>
+            <nav id="day-list" class="day-list" aria-label="每日课程"></nav>
+          </section>
+          <section class="panel">
+            <div class="panel-header">
+              <h2>课程规划</h2>
+              <p>浓缩到 650 个真正能开口的核心表达</p>
+            </div>
+            <div id="plan-list" class="plan-list"></div>
+          </section>
+        </aside>
+
+        <section class="content">
+          <section class="panel lesson-panel">
+            <div class="panel-header panel-header-wide">
+              <div>
+                <h2 id="lesson-title">Day 1</h2>
+                <p id="lesson-summary"></p>
+              </div>
+              <div class="progress-chip" id="lesson-progress"></div>
+            </div>
+            <div class="word-grid" id="word-grid"></div>
+          </section>
+        </section>
+
+        <aside class="detail-column">
+          <section class="panel detail-panel" id="detail-panel"></section>
+        </aside>
+      </main>
+    </div>
+
+    <script type="module" src="./app.js?v=20260713-150verbs-examples-fix1"></script>
+  </body>
+</html>
